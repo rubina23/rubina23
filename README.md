@@ -45,7 +45,7 @@ Alongside AI and backend engineering, I bring strong software quality practices�
 
 ## 🚀 Featured Projects
 
-### 1. 🏥 MedDesk AI — Intelligent Clinical Front-Desk & Workflow Agent
+### 1. 🏥 MedDesk AI — Smart Diagnostic & Clinic Assistant
 > An AI-powered front-desk assistant and RAG system engineered to handle domain-specific clinical queries, structured information capture, and automated task execution with strict operational guardrails.
 
 - **Tech Stack:** `Python` `FastAPI` `PostgreSQL` `pgvector` `Google Gemini Embeddings` `Groq LLMs` `MCP`
