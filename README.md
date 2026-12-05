@@ -279,7 +279,7 @@ Currently, I am pursuing an **M.Sc. in Computer Science and Engineering** at **S
 
 # Hi there, I'm Rubina Begum 👋
 -->
-
+<!--
 <details>
 <summary><b>📂 View Other Machine Learning Projects</b></summary>
 <br>
@@ -289,7 +289,7 @@ Currently, I am pursuing an **M.Sc. in Computer Science and Engineering** at **S
 * **Water Potability Prediction:** ML system to classify safe drinking water.
 * **Diabetes & Loan Approval Systems:** Highly accurate Logistic Regression models with interactive Gradio UI.
 </details>
-
+-->
 ---
 <!--
 ## 🛠️ Technical Expertise
