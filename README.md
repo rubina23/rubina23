@@ -22,11 +22,11 @@
 
 ## 👩‍💻 About Me
 
-I am a Computer Science & Engineering graduate and **AI/ML & Backend Engineer** specializing in **Python, FastAPI, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and AI-powered workflow automation**.
+I am a Computer Science & Engineering graduate and **AI/ML & Backend Engineer** specializing in **Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and AI-powered workflow automation.**
 
-I design and build production-ready backend systems, REST APIs, and intelligent agents using **Python, FastAPI, PostgreSQL (`pgvector`), LangChain, and Model Context Protocol (MCP)**. Through projects like **MedDesk AI** (an AI front-desk assistant with strict operational guardrails) and **DocuMind AI** (an automated clinical document QA system), I focus on building reliable, low-latency AI applications that solve real-world operational problems.
+I design and build production-ready backend systems, REST APIs, and intelligent agents using **Python, FastAPI, PostgreSQL (`pgvector`), LangChain, and Model Context Protocol (MCP)**. Through projects like **MedDesk AI** (an AI front-desk assistant with strict operational guardrails) and **DocuMind AI** (an automated clinical document QA system), I focus on building reliable, low-latency AI applications for healthcare and real-world operational workflows.
 
-Alongside AI and backend engineering, I bring strong software quality practices—including automated testing with **Pytest** and REST API validation with **Postman**—as well as prior experience collaborating asynchronously within US-based remote workflows.
+Alongside core development, I ensure production reliability through automated testing with **Pytest** and REST API validation with **Postman**, backed by hands-on experience in NLP/LLM research and asynchronous collaboration within US-based remote workflows.
 
 ---
 
@@ -115,10 +115,10 @@ Alongside AI and backend engineering, I bring strong software quality practices�
 
 - **Independent AI/ML Engineer** – Self-Employed *(Apr 2023 – Present)*  
   Designing, building, and deploying end-to-end AI agents, RAG pipelines, and FastAPI backend services.
-- **Research Contributor** – AIML Professional Community Bangladesh *(Aug 2025 – Present)*  
+- **Research Contributor** – AIML Professional Community Bangladesh *(Aug 2025 – October 2026)*  
   Investigating LLM compression, quantization, and lightweight clinical edge deployment.
-- **Lecturer (Computer Science & Information Systems)** – North East Nursing College, Sylhet *(Jan 2019 – Present)*
-- **Virtual Paralegal (Remote)** – Monir Mehran Law Firm, PC., Georgia, USA *(Jan 2022 – Mar 2023)*
+- **Lecturer (Nursing Informatics, Computer Science & ICT)** – North East Nursing College, Sylhet *(Nov 2019 – Present)*
+- **Virtual Paralegal (Remote)** – Monir Mehran Law Firm, PC., Georgia, USA *(Oct 2022 – Mar 2023)*
 - **Guest Lecturer (Computer Science)** – North East Institute of Health Technology, Sylhet *(Jan 2020 – Dec 2025)*
 
 ---
