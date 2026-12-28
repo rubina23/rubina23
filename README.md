@@ -2,7 +2,7 @@
 
 AI/ML Engineer focused on **LLMs, NLP, Retrieval-Augmented Generation (RAG)**, and **Healthcare AI**.
 
-<!-- > *Designing and building production-ready AI agents, RAG pipelines, and low-latency backend systems with strict operational guardrails.* -->
+<!-- > *Designingg and building production-ready AI agents, RAG pipelines, and low-latency backend systems with strict operational guardrails.* -->
 
 <!-- <br/> -->
 <!-- [![Portfolio](https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white)](https://rubina23.github.io/)
